@@ -1,0 +1,14 @@
+c:\Users\alfeu\Desktop\SENAI\Scripts\Luta\bin\Debug\net10.0\Luta.exe
+C:\Users\alfeu\Desktop\SENAI\Scripts\Luta\bin\Debug\net10.0\Luta.deps.json
+C:\Users\alfeu\Desktop\SENAI\Scripts\Luta\bin\Debug\net10.0\Luta.runtimeconfig.json
+c:\Users\alfeu\Desktop\SENAI\Scripts\Luta\bin\Debug\net10.0\Luta.dll
+c:\Users\alfeu\Desktop\SENAI\Scripts\Luta\bin\Debug\net10.0\Luta.pdb
+c:\Users\alfeu\Desktop\SENAI\Scripts\Luta\obj\Debug\net10.0\Luta.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\alfeu\Desktop\SENAI\Scripts\Luta\obj\Debug\net10.0\Luta.AssemblyInfoInputs.cache
+c:\Users\alfeu\Desktop\SENAI\Scripts\Luta\obj\Debug\net10.0\Luta.AssemblyInfo.cs
+c:\Users\alfeu\Desktop\SENAI\Scripts\Luta\obj\Debug\net10.0\Luta.csproj.CoreCompileInputs.cache
+c:\Users\alfeu\Desktop\SENAI\Scripts\Luta\obj\Debug\net10.0\Luta.dll
+c:\Users\alfeu\Desktop\SENAI\Scripts\Luta\obj\Debug\net10.0\refint\Luta.dll
+c:\Users\alfeu\Desktop\SENAI\Scripts\Luta\obj\Debug\net10.0\Luta.pdb
+C:\Users\alfeu\Desktop\SENAI\Scripts\Luta\obj\Debug\net10.0\Luta.genruntimeconfig.cache
+C:\Users\alfeu\Desktop\SENAI\Scripts\Luta\obj\Debug\net10.0\ref\Luta.dll
